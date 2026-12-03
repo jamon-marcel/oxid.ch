@@ -63,6 +63,11 @@
     height: auto;
     width: 100%;
   }
+
+  // Plans are mostly transparent PNGs: light gray behind them, as before
+  &.is-plan {
+    background-color: $color-light;
+  }
 }
 
 .project-grid:last-child .project-grid__col:last-child .project-grid__image:last-child {
