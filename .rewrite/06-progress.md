@@ -1470,7 +1470,8 @@ with the white line, multi-image rows scaled together as one composition
   gets the stack's column size and is cropped by `cover` (a 3:4 beside two
   16:10 loses about 3% top and bottom; a plan is letterboxed). Checked on
   30 @1600×900: `1-1` line at 790.2–802.2 px, `1-2` at 790–802. A `1-1`
-  row with two different ratios still splits by ratio.
+  row with two different ratios still splits by ratio. Commit `b5e067b`;
+  next: deploy to production, then let the client know.
 - Example pages sent to the client: `/projekt/52`, `40`, `30`, `5`, `56`, `47`.
 - Client feedback (2026-11-03): gray at the sides is fine, but every row
   should be the same width, compositions as wide as the landscape images.
